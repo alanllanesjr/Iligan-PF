@@ -1,0 +1,94 @@
+ body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .game-wrapper {
+            display: flex;
+            gap: 30px;
+            padding: 20px;
+            background: var(--panel);
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+        }
+
+        #viewport {
+            width: 400px;
+            height: 400px;
+            background-color: #0f3460;
+            position: relative;
+            border: 4px solid #533483;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        #player {
+            width: 40px;
+            height: 40px;
+            background-color: var(--accent);
+            position: absolute;
+            top: 180px;
+            left: 180px;
+            border-radius: 6px;
+            box-shadow: 0 0 15px var(--accent);
+            transition: 0.1s ease-out;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+       
+        .control-panel {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 180px;
+            border-left: 2px solid #533483;
+            padding-left: 20px;
+        }
+
+        .d-pad {
+            display: grid;
+            grid-template-areas: 
+                ".    up    ."
+                "left down  right";
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .btn {
+            width: 50px;
+            height: 50px;
+            border: none;
+            background: #533483;
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: transform 0.1s, background 0.1s;
+        }
+
+        .btn:active {
+            background: var(--accent);
+            transform: scale(0.9);
+        }
+
+        .up { grid-area: up; }
+        .down { grid-area: down; }
+        .left { grid-area: left; }
+        .right { grid-area: right; }
+
+        .stats {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+ 
